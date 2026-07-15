@@ -1,0 +1,22 @@
+// ── 1. Theme BEFORE component styles (order is mandatory) ───────────────────
+@use '@carbon/react/scss/themes' as themes;
+@use '@carbon/react/scss/theme' with (
+  $theme: themes.$g100
+);
+
+// ── 2. All Carbon component styles ──────────────────────────────────────────
+@use '@carbon/react/scss/components';
+
+// ── 3. Carbon grid / layout utilities ────────────────────────────────────────
+@use '@carbon/react/scss/grid';
+
+// ── App resets ────────────────────────────────────────────────────────────────
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background-color: var(--cds-background);
+  color: var(--cds-text-primary);
+  font-family: 'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif;
+}

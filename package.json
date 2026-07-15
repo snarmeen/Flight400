@@ -1,0 +1,26 @@
+{
+  "name": "create-order",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Flight400 Create Order – React 18 + Carbon g100 modernisation",
+  "type": "module",
+  "scripts": {
+    "dev":     "ESBUILD_BINARY_PATH=$(node -e \"require.resolve('esbuild-wasm/bin/esbuild')\" | xargs) vite --host 0.0.0.0 --port 3000",
+    "build":   "ESBUILD_BINARY_PATH=$(node -e \"require.resolve('esbuild-wasm/bin/esbuild')\" | xargs) vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "dependencies": {
+    "@carbon/icons-react": "^11.0.0",
+    "@carbon/react": "^1.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "sass": "^1.63.6"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.15",
+    "@types/react-dom": "^18.2.7",
+    "@vitejs/plugin-react": "^4.0.3",
+    "esbuild-wasm": "^0.18.20",
+    "vite": "^4.4.5"
+  }
+}
